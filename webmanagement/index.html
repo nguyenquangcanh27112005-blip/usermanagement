@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý bán hàng</title>
+
+    <link rel="stylesheet"
+          href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🛒 QUẢN LÝ BÁN HÀNG</h1>
+
+    <div class="toolbar">
+
+        <button onclick="hienThiFormThem()">
+            ➕ Thêm sản phẩm
+        </button>
+
+        <button onclick="sapXepTang()">
+            ↑ Giá tăng
+        </button>
+
+        <button onclick="sapXepGiam()">
+            ↓ Giá giảm
+        </button>
+
+    </div>
+
+    <br>
+
+    <input
+            id="keyword"
+            placeholder="Tìm sản phẩm"
+            oninput="timKiem()">
+
+    <input
+            type="number"
+            id="minPrice"
+            placeholder="Giá từ">
+
+    <input
+            type="number"
+            id="maxPrice"
+            placeholder="Giá đến">
+
+    <button onclick="timTheoGia()">
+        Tìm giá
+    </button>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2 id="tongSP">0</h2>
+            <p>Sản phẩm</p>
+        </div>
+
+        <div class="card">
+            <h2 id="tongSL">0</h2>
+            <p>Tồn kho</p>
+        </div>
+
+        <div class="card">
+            <h2 id="tongTien">0</h2>
+            <p>Giá trị kho</p>
+        </div>
+
+    </div>
+
+    <div id="main"></div>
+
+</div>
+
+<script src="Product.js"></script>
+<script src="ProductManager.js"></script>
+<script src="index.js"></script>
+
+</body>
+
+</html>
